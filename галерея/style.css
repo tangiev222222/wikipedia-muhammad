@@ -1,0 +1,26 @@
+.gallery {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10 rgba(0, 0, 0.1);
+    transition: tranform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+body {
+    background-color: rgb(29, 26, 26);
+    text-align: center;
+    color: rgb(5, 5, 107);
+}

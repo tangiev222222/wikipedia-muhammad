@@ -1,0 +1,35 @@
+
+.j {
+    background-color: #696969de;
+    color: #0625a05f;
+    line-height: 1.6;
+    padding:20px;
+    font-size: 30px;
+}
+h1 {
+    text-align: center;
+    
+}
+
+.main-info {
+    display:flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main-info img {
+    width: 450px;
+    border-radius: 8px;
+}
+
+ul {
+    background-color: rgb(0, 0, 0);
+    padding: 15px ;
+    border-radius: 5px ;
+}
+
+a {
+    
+    text-decoration: underline;
+}
